@@ -1,4 +1,7 @@
-Welcome to the DietScoop wiki!
+
+***
+
+## Welcome to the DietScoop wiki!
 
 | **Name**  | **CCID** |
 | ------------- | ------------- |
