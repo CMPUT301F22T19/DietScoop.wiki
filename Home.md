@@ -2,6 +2,8 @@
 
 **Problem Description:** https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633
 
+
+# Members
 | **Name**  | **CCID** |
 | ------------- | ------------- |
 | Gurbir Sandha  | gurbir  |
@@ -10,3 +12,6 @@
 | Karan Sharma  | ks2  |
 | Albert Dinh  | dadinh |
 | Arjun Mehta  | mehta1 |
+
+
+# Meeting Minutes
