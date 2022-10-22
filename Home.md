@@ -17,6 +17,7 @@
 ### Meeting Minutes
 * [09/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/Meeting-2022-10-09)
 * [16/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/16-10-2022)
+* [21/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/21-10-2022)
 
 ### Project Milestones
 * Part 2
