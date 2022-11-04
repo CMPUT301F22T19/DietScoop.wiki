@@ -1,6 +1,6 @@
 # Database
-## Database.java
+## `Database.java`
 The `Database` class wraps a FirebaseFirestore instance and collection references for the various collections in the database (IngredientStorage, Recipes, etc). The class contains getter methods for these collection references. For the IngredientStorage collection, the methods that interact with the database are `removeIngredientFromStorage` , `addIngredientToStorage` , `updateIngredientInStorage` , and `getIngredientStorage`. `getIngredientStorage` queries the DB for all documents in the IngredientStorage collection. For the Recipes collection, the methods that interact with the database are `removeRecipeFromStorage` , `addRecipeToStorage` , and `getRecipeStorage`. `getRecipeStorage` queries the DB for all documents in the Recipes collection. These calls execute asynchronously so you can't access updated data in real time. 
-If you want to update the UI with up-to-date data, you need to set the appropriate adapter and pass it as an argument into 
-## IngredientStorage.java
+If you want to update the UI with data, you need to set the appropriate adapter and pass it as an argument into the appropriate method in one of the following classes (see below for explanation).
+## `IngredientStorage.java` and `RecipeStorage.java`
 This class wraps an instance of `Database` and an `ArrayList` that is linked to the front end with an adapter. This class has a getter for this `ArrayList` which does not query the database. The other methods interact with the database through the wrapped `Database` instance. The `sortBy` method uses `IngredientComparator` to sort the displayed list. The `setupIngredientSnapshotListener` listens for any event in the database and populates the `ArrayList` with up-to-date data. This method can optionally take an `adapter` parameter that can be used to update the associated UI element.
