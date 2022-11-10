@@ -19,6 +19,7 @@
 * [16/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/16-10-2022)
 * [21/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/21-10-2022)
 * [30/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/30--10--2022)
+* [09/11/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/9-11-2022)
 
 ### Project Milestones
 * Part 2
