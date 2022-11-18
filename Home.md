@@ -20,9 +20,11 @@
 * [21/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/21-10-2022)
 * [30/10/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/30--10--2022)
 * [09/11/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/9-11-2022)
+* [17/11/2022](https://github.com/CMPUT301F22T19/DietScoop/wiki/17-11-2022)
 
 ### Project Milestones
 * Part 2
     * [Object-Oriented Analysis](https://github.com/CMPUT301F22T19/DietScoop/blob/main/doc/CRC_CARDS_FINAL.pdf)
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F22T19/DietScoop/blob/main/doc/UI_wireframe_Oct14.png)
     * [Product Backlog](https://github.com/CMPUT301F22T19/DietScoop/wiki/Backlog)
+
