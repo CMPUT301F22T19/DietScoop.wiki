@@ -33,4 +33,8 @@
     * [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301F22T19/DietScoop/blob/main/doc/UI_Wireframe_Nov3.png)
     * [Updated UML](https://github.com/CMPUT301F22T19/DietScoop/blob/main/doc/CMPUT301_DietScoopUMLDiagram.svg)
 
+* Part 4
+    * [UI WireFrame](https://github.com/CMPUT301F22T19/DietScoop/blob/main/doc/WireframePart4.pdf)
+    * [UML Part 4](https://github.com/CMPUT301F22T19/DietScoop/blob/main/doc/Part4_UML.svg)
+
 
